@@ -26,10 +26,13 @@ body {
  font-weight: bold;
  font-size: 0.8rem;
 .hero {
+<<<<<<< HEAD
  background: linear-gradient(135deg, #B91C1C, #991B1B);
  color: #FFFFFF;
  text-align: center;
- padding: 3.5rem 1rem;
+ padding: 4rem 1.5rem;
+
+
 }
 .footer {
  text-align: center;
